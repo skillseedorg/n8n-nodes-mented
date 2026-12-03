@@ -1,0 +1,13 @@
+{
+	"node": "n8n-nodes-mented.mented",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Development"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/skillseedorg/n8n-nodes-mented?tab=readme-ov-file"
+			}
+		]
+	}
+}
