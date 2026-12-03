@@ -70,4 +70,5 @@ Mented makes this node. Results link to the full report on trymented.com, and th
 
 ## Version history
 
+- **0.1.1**: published through npm Trusted Publishing; no change to the node.
 - **0.1.0**: first release, with the **Check Website** operation.
