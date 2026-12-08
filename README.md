@@ -36,6 +36,12 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 | `summary` | The result as a short Markdown summary |
 | `checkedAt` | When the check ran |
 
+### Options
+
+Optional settings sit in the node's **Options** collection (click **Add option**):
+
+- **Include Fix Instructions** (`includeInstructions`, on by default): whether the output has the `instructions` field.
+
 The node can also be used as a tool by n8n's AI Agent node.
 
 ## Credentials
@@ -70,5 +76,7 @@ Mented makes this node. Results link to the full report on trymented.com, and th
 
 ## Version history
 
+- **0.1.3**: README documents the Options collection; no change to the node.
+- **0.1.2**: **Include Fix Instructions** moved from the top level of the form into an **Options** collection, as n8n asks for optional parameters. It stays on by default.
 - **0.1.1**: published through npm Trusted Publishing; no change to the node.
 - **0.1.0**: first release, with the **Check Website** operation.
