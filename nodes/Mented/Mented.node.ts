@@ -60,17 +60,26 @@ export class Mented implements INodeType {
 				},
 			},
 			{
-				displayName: 'Include Fix Instructions',
-				name: 'includeInstructions',
-				type: 'boolean',
-				default: true,
-				description:
-					'Whether to include every fix as step-by-step Markdown that you can pass to a coding agent',
+				displayName: 'Options',
+				name: 'options',
+				type: 'collection',
+				placeholder: 'Add Option',
+				default: {},
 				displayOptions: {
 					show: {
 						operation: ['checkWebsite'],
 					},
 				},
+				options: [
+					{
+						displayName: 'Include Fix Instructions',
+						name: 'includeInstructions',
+						type: 'boolean',
+						default: true,
+						description:
+							'Whether to include every fix as step-by-step Markdown that you can pass to a coding agent',
+					},
+				],
 			},
 		],
 	};
@@ -87,7 +96,9 @@ export class Mented implements INodeType {
 						itemIndex,
 					});
 				}
-				const includeInstructions = this.getNodeParameter('includeInstructions', itemIndex) as boolean;
+				const options = this.getNodeParameter('options', itemIndex, {}) as IDataObject;
+				// On unless turned off under Options.
+				const includeInstructions = options.includeInstructions !== false;
 
 				const response = (await this.helpers.httpRequest({
 					method: 'POST',

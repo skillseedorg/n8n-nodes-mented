@@ -31,7 +31,7 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 | `blocked` | `true` when a firewall or bot wall turned automated visitors away. Fix this first: AI crawlers are turned away too |
 | `fixes` | Every fix, most important first, each with `title`, `status`, `impact` (high, medium, low), `found`, `why` and `fix` |
 | `passed` | The checks the site passes |
-| `instructions` | Every fix as step-by-step Markdown for a coding agent (turn off **Include Fix Instructions** to leave it out) |
+| `instructions` | Every fix as step-by-step Markdown for a coding agent (on by default; to leave it out, add **Options > Include Fix Instructions** and turn it off) |
 | `reportUrl` | The full report on trymented.com |
 | `summary` | The result as a short Markdown summary |
 | `checkedAt` | When the check ran |
